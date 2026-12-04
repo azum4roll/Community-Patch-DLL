@@ -17,6 +17,7 @@ local TextColor = {
 	Cyan = C('COLOR_CYAN'),
 	Brown = C('COLOR_BROWN_TEXT'),
 	Green = C('COLOR_GREEN'),
+	Black = C('COLOR_BLACK'),
 	White = C('COLOR_WHITE'),
 	Yellow = C('COLOR_YELLOW'),
 	Magenta = C('COLOR_MAGENTA'),
